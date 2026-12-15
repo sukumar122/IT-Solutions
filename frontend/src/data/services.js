@@ -1,0 +1,8 @@
+export const SERVICES = [
+  { id: 'web', to: '/business', title: 'Web development', desc: 'Websites that bring in customers.', items: ['Business websites', 'Portfolio websites', 'Landing pages', 'E-commerce', 'Redesigns', 'Maintenance'] },
+  { id: 'software', to: '/services/software', title: 'Software development', desc: 'Custom tools built around how you work.', items: ['Custom web applications', 'Backend and API development', 'Database design', 'Admin dashboards', 'Inventory, CRM and management systems', 'Booking systems', 'SaaS MVPs', 'Third-party integrations'] },
+  { id: 'ai', to: '/services/ai', title: 'AI and automation', desc: 'Save hours on repeat work.', items: ['AI chatbots', 'Document assistants', 'Knowledge-base assistants', 'AI API integration', 'Workflow automation', 'Business process automation', 'Custom AI applications'] },
+  { id: 'cloud', to: '/services/cloud', title: 'Cloud and DevOps', desc: 'Get your app live and keep it running.', items: ['AWS deployment', 'Docker containerisation', 'CI/CD pipelines', 'Infrastructure automation', 'Application monitoring', 'Server configuration', 'Deployment troubleshooting'] },
+  { id: 'student', to: '/students', title: 'Student project guidance', desc: 'Mentoring so you understand your own project.', items: ['Topic selection', 'Architecture guidance', 'Database design', 'Debugging help', 'Documentation guidance', 'Presentation preparation'] },
+];
+export const PROCESS = ['Discuss your requirements', 'Understand the problem', 'Prepare a solution and quotation', 'Design and develop', 'Test and review with you', 'Deliver and deploy', 'Provide ongoing support'];
